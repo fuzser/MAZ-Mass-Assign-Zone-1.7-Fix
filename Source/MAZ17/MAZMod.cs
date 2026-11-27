@@ -29,89 +29,199 @@ namespace MAZMassAssignZone
         {
             Listing_Standard listing = new Listing_Standard();
             listing.Begin(inRect);
-            listing.Label("MAZ_AllPawnsShortcutSetting".Translate());
             listing.Label("MAZ_ModifierHelp".Translate());
             listing.Gap();
 
-            bool oldShift = Settings.RequireShift;
-            bool oldControl = Settings.RequireControl;
-            bool oldAlt = Settings.RequireAlt;
+            bool oldListedShift = Settings.ListedRequireShift;
+            bool oldListedControl = Settings.ListedRequireControl;
+            bool oldListedAlt = Settings.ListedRequireAlt;
+            bool oldAllShift = Settings.AllRequireShift;
+            bool oldAllControl = Settings.AllRequireControl;
+            bool oldAllAlt = Settings.AllRequireAlt;
 
-            listing.CheckboxLabeled("Shift", ref Settings.RequireShift);
-            listing.CheckboxLabeled("Ctrl", ref Settings.RequireControl);
-            listing.CheckboxLabeled("Alt", ref Settings.RequireAlt);
+            listing.Label("MAZ_ListedPawnsShortcutSetting".Translate());
+            DrawModifierChoices(
+                listing,
+                ref Settings.ListedRequireShift,
+                ref Settings.ListedRequireControl,
+                ref Settings.ListedRequireAlt);
+            listing.Label("MAZ_CurrentListedShortcut".Translate(Settings.ListedShortcutLabel));
+            listing.GapLine();
 
-            if (Settings.ModifierCount == 0)
+            listing.Label("MAZ_AllPawnsShortcutSetting".Translate());
+            DrawModifierChoices(
+                listing,
+                ref Settings.AllRequireShift,
+                ref Settings.AllRequireControl,
+                ref Settings.AllRequireAlt);
+            listing.Label("MAZ_CurrentAllShortcut".Translate(Settings.AllShortcutLabel));
+
+            bool changed =
+                oldListedShift != Settings.ListedRequireShift ||
+                oldListedControl != Settings.ListedRequireControl ||
+                oldListedAlt != Settings.ListedRequireAlt ||
+                oldAllShift != Settings.AllRequireShift ||
+                oldAllControl != Settings.AllRequireControl ||
+                oldAllAlt != Settings.AllRequireAlt;
+
+            if (changed &&
+                (Settings.ListedModifierCount == 0 || Settings.AllModifierCount == 0))
             {
-                Settings.RequireShift = oldShift;
-                Settings.RequireControl = oldControl;
-                Settings.RequireAlt = oldAlt;
+                RestorePreviousShortcuts();
                 Messages.Message("MAZ_AtLeastOneModifier".Translate(), MessageTypeDefOf.RejectInput, false);
             }
-
-            if (oldShift != Settings.RequireShift ||
-                oldControl != Settings.RequireControl ||
-                oldAlt != Settings.RequireAlt)
+            else if (changed && Settings.ShortcutsConflict)
+            {
+                RestorePreviousShortcuts();
+                Messages.Message("MAZ_ShortcutsMustDiffer".Translate(), MessageTypeDefOf.RejectInput, false);
+            }
+            else if (changed)
             {
                 Settings.Write();
             }
 
-            listing.Gap();
-            listing.Label("MAZ_CurrentShortcut".Translate(Settings.ShortcutLabel));
             listing.End();
+
+            void RestorePreviousShortcuts()
+            {
+                Settings.ListedRequireShift = oldListedShift;
+                Settings.ListedRequireControl = oldListedControl;
+                Settings.ListedRequireAlt = oldListedAlt;
+                Settings.AllRequireShift = oldAllShift;
+                Settings.AllRequireControl = oldAllControl;
+                Settings.AllRequireAlt = oldAllAlt;
+            }
+        }
+
+        private static void DrawModifierChoices(
+            Listing_Standard listing,
+            ref bool requireShift,
+            ref bool requireControl,
+            ref bool requireAlt)
+        {
+            listing.CheckboxLabeled("Shift", ref requireShift);
+            listing.CheckboxLabeled("Ctrl", ref requireControl);
+            listing.CheckboxLabeled("Alt", ref requireAlt);
         }
     }
 
     public sealed class MAZSettings : ModSettings
     {
-        public bool RequireShift;
-        public bool RequireControl;
-        public bool RequireAlt = true;
+        public bool ListedRequireShift = true;
+        public bool ListedRequireControl;
+        public bool ListedRequireAlt;
+        public bool AllRequireShift;
+        public bool AllRequireControl;
+        public bool AllRequireAlt = true;
 
-        public int ModifierCount =>
-            (RequireShift ? 1 : 0) +
-            (RequireControl ? 1 : 0) +
-            (RequireAlt ? 1 : 0);
+        public int ListedModifierCount => CountModifiers(
+            ListedRequireShift,
+            ListedRequireControl,
+            ListedRequireAlt);
 
-        public string ShortcutLabel
-        {
-            get
-            {
-                List<string> keys = new List<string>(4);
-                if (RequireShift)
-                {
-                    keys.Add("Shift");
-                }
-                if (RequireControl)
-                {
-                    keys.Add("Ctrl");
-                }
-                if (RequireAlt)
-                {
-                    keys.Add("Alt");
-                }
-                keys.Add("MAZ_LeftMouseButton".Translate());
-                return string.Join(" + ", keys);
-            }
-        }
+        public int AllModifierCount => CountModifiers(
+            AllRequireShift,
+            AllRequireControl,
+            AllRequireAlt);
 
-        public bool Matches(Event currentEvent)
-        {
-            return currentEvent.shift == RequireShift &&
-                   currentEvent.control == RequireControl &&
-                   currentEvent.alt == RequireAlt;
-        }
+        public bool ShortcutsConflict =>
+            ListedRequireShift == AllRequireShift &&
+            ListedRequireControl == AllRequireControl &&
+            ListedRequireAlt == AllRequireAlt;
+
+        public string ListedShortcutLabel => BuildShortcutLabel(
+            ListedRequireShift,
+            ListedRequireControl,
+            ListedRequireAlt);
+
+        public string AllShortcutLabel => BuildShortcutLabel(
+            AllRequireShift,
+            AllRequireControl,
+            AllRequireAlt);
+
+        public bool MatchesListed(Event currentEvent) => Matches(
+            currentEvent,
+            ListedRequireShift,
+            ListedRequireControl,
+            ListedRequireAlt);
+
+        public bool MatchesAll(Event currentEvent) => Matches(
+            currentEvent,
+            AllRequireShift,
+            AllRequireControl,
+            AllRequireAlt);
 
         public override void ExposeData()
         {
-            Scribe_Values.Look(ref RequireShift, "requireShift", false);
-            Scribe_Values.Look(ref RequireControl, "requireControl", false);
-            Scribe_Values.Look(ref RequireAlt, "requireAlt", true);
+            Scribe_Values.Look(ref ListedRequireShift, "listedRequireShift", true);
+            Scribe_Values.Look(ref ListedRequireControl, "listedRequireControl", false);
+            Scribe_Values.Look(ref ListedRequireAlt, "listedRequireAlt", false);
 
-            if (Scribe.mode == LoadSaveMode.PostLoadInit && ModifierCount == 0)
+            // Preserve the all-pawns shortcut saved by version 1.9.0.
+            Scribe_Values.Look(ref AllRequireShift, "requireShift", false);
+            Scribe_Values.Look(ref AllRequireControl, "requireControl", false);
+            Scribe_Values.Look(ref AllRequireAlt, "requireAlt", true);
+
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
-                RequireAlt = true;
+                RepairInvalidSettings();
             }
+        }
+
+        private void RepairInvalidSettings()
+        {
+            if (ListedModifierCount == 0)
+            {
+                ListedRequireShift = true;
+            }
+
+            if (AllModifierCount == 0)
+            {
+                AllRequireAlt = true;
+            }
+
+            if (!ShortcutsConflict)
+            {
+                return;
+            }
+
+            bool listedIsAltOnly = ListedRequireAlt &&
+                                   !ListedRequireShift &&
+                                   !ListedRequireControl;
+            AllRequireShift = false;
+            AllRequireControl = listedIsAltOnly;
+            AllRequireAlt = !listedIsAltOnly;
+        }
+
+        private static int CountModifiers(bool shift, bool control, bool alt) =>
+            (shift ? 1 : 0) + (control ? 1 : 0) + (alt ? 1 : 0);
+
+        private static bool Matches(
+            Event currentEvent,
+            bool requireShift,
+            bool requireControl,
+            bool requireAlt) =>
+            currentEvent.shift == requireShift &&
+            currentEvent.control == requireControl &&
+            currentEvent.alt == requireAlt;
+
+        private static string BuildShortcutLabel(bool shift, bool control, bool alt)
+        {
+            List<string> keys = new List<string>(4);
+            if (shift)
+            {
+                keys.Add("Shift");
+            }
+            if (control)
+            {
+                keys.Add("Ctrl");
+            }
+            if (alt)
+            {
+                keys.Add("Alt");
+            }
+            keys.Add("MAZ_LeftMouseButton".Translate());
+            return string.Join(" + ", keys);
         }
     }
 
@@ -126,15 +236,17 @@ namespace MAZMassAssignZone
                 return true;
             }
 
-            if (MAZMod.Settings.Matches(Event.current))
+            // Listed-pawn mode wins defensively if a hand-edited config somehow
+            // makes both shortcuts identical, preventing an accidental map-wide edit.
+            if (MAZMod.Settings.MatchesListed(Event.current))
             {
-                MassAreaDrawer.Draw(rect, table, allPlayerControlledPawns: true);
+                MassAreaDrawer.Draw(rect, table, allPlayerControlledPawns: false);
                 return false;
             }
 
-            if (Event.current.shift)
+            if (MAZMod.Settings.MatchesAll(Event.current))
             {
-                MassAreaDrawer.Draw(rect, table, allPlayerControlledPawns: false);
+                MassAreaDrawer.Draw(rect, table, allPlayerControlledPawns: true);
                 return false;
             }
 
@@ -155,8 +267,8 @@ namespace MAZMassAssignZone
                 __result = __result.Substring(0, __result.Length - suffix.Length);
             }
 
-            __result += "\n" + "MAZ_ListedPawnsTip".Translate();
-            __result += "\n" + "MAZ_AllPawnsTip".Translate(MAZMod.Settings.ShortcutLabel);
+            __result += "\n" + "MAZ_ListedPawnsTip".Translate(MAZMod.Settings.ListedShortcutLabel);
+            __result += "\n" + "MAZ_AllPawnsTip".Translate(MAZMod.Settings.AllShortcutLabel);
         }
     }
 

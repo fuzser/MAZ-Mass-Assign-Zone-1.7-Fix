@@ -3,11 +3,14 @@
  <AllowedAreaShiftClickTip>Hold Shift and left-click to assign all listed pawns to an area.</AllowedAreaShiftClickTip>
  <MAZ_SettingsCategory>MAZ Mass Assign Zone</MAZ_SettingsCategory>
  <MAZ_AllPawnsShortcutSetting>All player-controlled pawns shortcut</MAZ_AllPawnsShortcutSetting>
- <MAZ_ModifierHelp>Select one to three unique modifier keys. Left-click is fixed.</MAZ_ModifierHelp>
+ <MAZ_ListedPawnsShortcutSetting>Currently listed pawns shortcut</MAZ_ListedPawnsShortcutSetting>
+ <MAZ_ModifierHelp>Configure each shortcut separately. Select one to three unique modifier keys; left-click is fixed.</MAZ_ModifierHelp>
  <MAZ_AtLeastOneModifier>Select at least one modifier key.</MAZ_AtLeastOneModifier>
- <MAZ_CurrentShortcut>Current shortcut: {0}</MAZ_CurrentShortcut>
+ <MAZ_ShortcutsMustDiffer>The two shortcuts cannot use the same modifier combination.</MAZ_ShortcutsMustDiffer>
+ <MAZ_CurrentListedShortcut>Current listed-pawns shortcut: {0}</MAZ_CurrentListedShortcut>
+ <MAZ_CurrentAllShortcut>Current all-pawns shortcut: {0}</MAZ_CurrentAllShortcut>
  <MAZ_LeftMouseButton>Left-click</MAZ_LeftMouseButton>
- <MAZ_ListedPawnsTip>Hold Shift and left-click an area to update all currently listed pawns.</MAZ_ListedPawnsTip>
+ <MAZ_ListedPawnsTip>Use {0} on an area to update all currently listed pawns.</MAZ_ListedPawnsTip>
  <MAZ_AllPawnsTip>Hold {0} on an area to update every player-controlled pawn on the current map.</MAZ_AllPawnsTip>
  <MAZUpdate>Mass Assign Zone has been updated to version</MAZUpdate>
  <Changelog1.8.1>Change log:

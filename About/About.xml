@@ -4,7 +4,7 @@
   <author>WorldLeader</author>
   <packageId>worldleader.mazmassassignzone</packageId>
   <url>https://github.com/fuzser/MAZ-Mass-Assign-Zone-1.7-Fix</url>
-  <modVersion>1.9.0</modVersion>
+  <modVersion>1.9.1</modVersion>
   <incompatibleWith>
     <li>wazz.UI.MAZ</li>
   </incompatibleWith>
@@ -24,9 +24,9 @@
   </loadAfter>
   <description>Mass-assign pawn allowed areas from the pawn-table header.
 
-Hold Shift while left-clicking an area to update all pawns currently listed in the table. To update every player-controlled pawn on the current map, hold the configurable modifier combination and left-click an area. The default is Alt + left-click.
+Both actions have separate configurable shortcuts. The defaults are Shift + left-click for all pawns currently listed in the table, and Alt + left-click for every player-controlled pawn on the current map.
 
-The mod settings let you select one to three unique modifiers from Shift, Ctrl, and Alt. Left-click is fixed and at least one modifier is required.
+For each shortcut, the mod settings let you select one to three unique modifiers from Shift, Ctrl, and Alt. Left-click is fixed, at least one modifier is required, and the two shortcuts cannot be identical. If a hand-edited configuration creates a conflict, the safer current-list action takes priority.
 
 This continued edition is rebuilt for RimWorld 1.7 and filters out pawns that do not support allowed areas. Requires Harmony. Enable only one MAZ Mass Assign Zone edition at a time.
 
@@ -34,9 +34,9 @@ Original authors: wazz/carp. The mass-assignment concept is based on Fluffy's An
 
 从角色列表标题栏批量设置角色的允许活动区域。
 
-按住 Shift 并左键点击区域，可修改当前列表中的全部角色。若要修改当前地图上所有由玩家控制的单位，请按住设置中配置的修饰键组合并左键点击区域。默认组合为 Alt + 左键。
+两个操作都可以分别配置快捷键。默认情况下，Shift + 左键用于修改当前列表中的全部角色，Alt + 左键用于修改当前地图上所有由玩家控制的单位。
 
-模组设置允许从 Shift、Ctrl 和 Alt 中选择一至三个互不重复的修饰键。左键固定，且至少需要选择一个修饰键。
+每个快捷键都可以在模组设置中从 Shift、Ctrl 和 Alt 选择一至三个互不重复的修饰键。左键固定，至少需要选择一个修饰键，并且两个快捷键不能完全相同。若手动修改配置造成冲突，将优先执行更安全的当前列表操作。
 
 本续作版针对 RimWorld 1.7 重新构建，并会跳过不支持允许区域的单位。需要 Harmony。请勿同时启用多个 MAZ Mass Assign Zone 版本。
 

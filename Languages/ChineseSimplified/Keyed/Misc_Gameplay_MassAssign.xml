@@ -3,11 +3,14 @@
  <AllowedAreaShiftClickTip>按住 Shift 并左键点击，可将当前列表中的全部角色分配到指定区域。</AllowedAreaShiftClickTip>
  <MAZ_SettingsCategory>MAZ 批量分配区域</MAZ_SettingsCategory>
  <MAZ_AllPawnsShortcutSetting>所有玩家可控单位快捷键</MAZ_AllPawnsShortcutSetting>
- <MAZ_ModifierHelp>选择一至三个互不重复的修饰键；左键固定。</MAZ_ModifierHelp>
+ <MAZ_ListedPawnsShortcutSetting>当前列表全部角色快捷键</MAZ_ListedPawnsShortcutSetting>
+ <MAZ_ModifierHelp>分别配置两个快捷键。每个快捷键选择一至三个互不重复的修饰键；左键固定。</MAZ_ModifierHelp>
  <MAZ_AtLeastOneModifier>请至少选择一个修饰键。</MAZ_AtLeastOneModifier>
- <MAZ_CurrentShortcut>当前快捷键：{0}</MAZ_CurrentShortcut>
+ <MAZ_ShortcutsMustDiffer>两个快捷键不能使用完全相同的修饰键组合。</MAZ_ShortcutsMustDiffer>
+ <MAZ_CurrentListedShortcut>当前列表快捷键：{0}</MAZ_CurrentListedShortcut>
+ <MAZ_CurrentAllShortcut>所有单位快捷键：{0}</MAZ_CurrentAllShortcut>
  <MAZ_LeftMouseButton>左键</MAZ_LeftMouseButton>
- <MAZ_ListedPawnsTip>按住 Shift 并左键点击区域，可修改当前列表中的全部角色。</MAZ_ListedPawnsTip>
+ <MAZ_ListedPawnsTip>在区域上使用 {0}，可修改当前列表中的全部角色。</MAZ_ListedPawnsTip>
  <MAZ_AllPawnsTip>在区域上使用 {0}，可修改当前地图上所有由玩家控制的单位。</MAZ_AllPawnsTip>
  <MAZUpdate>批量分配区域已更新至版本</MAZUpdate>
  <Changelog1.8.1>更新日志：
