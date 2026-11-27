@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Hoia all Shift-klahvi, et määrata kõik loetletud etturid tsooni!\nHoia all Shift+Ctrl-klahvi, et määrata kõik praegusel kaardil olevad etturid tsooni!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Massilise tsooni määramise funktsiooni on uuendatud versioonile</MAZUpdate>
+ <Changelog1.8.1>Muudatuste logi:
+- Lisatud uus funktsioon, kus Shift+Ctrl all hoides määratakse kõik mängija juhitavad etturid praegusel kaardil tsooni.
+- Lisatud uued efektid; vilkumine tsooni määramisel ja kollane ääris kõigi määramisrežiimide jaoks.
+- Testitakse seda lahedat uue versiooni teavitusmenüüd.
+- Unustasin lähtekoodi uuendada, aga tegin seda ka.
+ </Changelog1.8.1>
+</LanguageData>

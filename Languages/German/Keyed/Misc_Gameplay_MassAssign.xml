@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Halte die Umschalttaste gedrückt, um alle aufgelisteten Spielfiguren einer Zone zuzuweisen!\nHalte Umschalt + Strg gedrückt, um alle Spielfiguren auf der aktuellen Karte einer Zone zuzuweisen!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Die Massenzuweisung von Zonen wurde auf Version 5.0 aktualisiert.</MAZUpdate>
+ <Changelog1.8.1>Änderungsprotokoll:
+
+- Neue Funktion hinzugefügt: Durch Gedrückthalten von Shift + Strg werden alle vom Spieler gesteuerten Spielfiguren auf der aktuellen Karte der Zone zugewiesen.
+
+- Neue Effekte hinzugefügt: Aufblitzen bei Zonenzuweisung und gelber Rahmen für den gesamten Zuweisungsmodus.
+
+- Test des neuen Benachrichtigungsmenüs.
+
+- Quellcode-Update vergessen, jetzt erledigt.
+ </Changelog1.8.1>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Țineți apăsată tasta Shift pentru a atribui toți pionii listați unei zone!\nȚineți apăsată tasta Shift+Control pentru a atribui toți pionii de pe harta curentă unei zone!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Zona de atribuire în masă a fost actualizată la versiunea</MAZUpdate>
+ <Changelog1.8.1>Jurnal de modificări:
+- S-a adăugat o nouă funcție prin care ținerea apăsată a tastelor shift+control va atribui zonei toți pionii controlați de jucători de pe harta curentă.
+- S-au adăugat efecte noi; clipire la atribuirea zonei și o margine galbenă pentru toate modurile de atribuire.
+- Testez acest meniu de notificări pentru noua versiune interesant.
+- Am uitat să actualizez sursa, am făcut și asta.
+ </Changelog1.8.1>
+</LanguageData>

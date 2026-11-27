@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Hold Shift nede for at tildele alle anførte bønder til en zone!\nHold Shift+Ctrl nede for at tildele alle bønder på det aktuelle kort til en zone!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Massetildelingszone er blevet opdateret til version</MAZUpdate>
+ <Changelog1.8.1>Ændringslog:
+- Tilføjet ny funktion, hvor nedeholdelse af shift+control tildeler alle spillerstyrede brikker på det aktuelle kort til zonen.
+
+- Tilføjet nye effekter; blink ved zonetildeling og en gul kant for alle tildelingstilstande.
+
+- Test af denne fede nye versionsnotifikationsmenu.
+
+- Glemte at opdatere kildekoden, gjorde det også.
+ </Changelog1.8.1>
+</LanguageData>

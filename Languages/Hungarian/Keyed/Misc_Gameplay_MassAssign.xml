@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Tartsd lenyomva a Shift billentyűt, hogy az összes felsorolt gyalogot egy zónához rendeld!\nTartsd lenyomva a Shift+Ctrl billentyűt, hogy az aktuális térképen lévő összes gyalogot egy zónához rendeld!</AllowedAreaShiftClickTip>
+ <MAZUpdate>A Zóna Tömeges Hozzárendelése frissült a</MAZUpdate>
+ <Changelog1.8.1>Változásnapló:
+- Új funkció került hozzáadásra, ahol a shift+control lenyomva tartása az aktuális térképen lévő összes játékos által irányított bábut a zónához rendeli.
+- Új effektek kerültek hozzáadásra; villogás zóna hozzárendeléskor és sárga szegély minden hozzárendelési módnál.
+- Teszteljük ezt a klassz új verzióértesítési menüt.
+- Elfelejtettük frissíteni a forráskódot, de azt is megtettem.
+ </Changelog1.8.1>
+</LanguageData>

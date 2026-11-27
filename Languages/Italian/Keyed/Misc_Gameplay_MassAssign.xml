@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Tieni premuto Maiusc per assegnare tutte le pedine elencate a una zona!\nTieni premuto Maiusc+Ctrl per assegnare tutte le pedine sulla mappa corrente a una zona!</AllowedAreaShiftClickTip>
+ <MAZUpdate>L'assegnazione di massa della zona è stata aggiornata alla versione</MAZUpdate>
+ <Changelog1.8.1>Registro modifiche:
+- Aggiunta una nuova funzionalità che consente di assegnare alla zona tutte le pedine controllate dai giocatori sulla mappa corrente tenendo premuto Maiusc+Ctrl.
+- Aggiunti nuovi effetti: flash durante l'assegnazione della zona e un bordo giallo per tutte le modalità di assegnazione.
+- Sto testando questo fantastico nuovo menu di notifica della versione.
+- Ho dimenticato di aggiornare il codice sorgente, l'ho fatto anch'io.
+ </Changelog1.8.1>
+</LanguageData>

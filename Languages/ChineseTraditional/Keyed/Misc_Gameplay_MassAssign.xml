@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>按住Shift鍵可將清單中所有棋子指派到指定區域！\n按住Shift+Ctrl鍵可將目前地圖上的所有棋子分配到指定區域！</AllowedAreaShiftClickTip>
+ <MAZUpdate>批量分配區域已更新至版本</MAZUpdate>
+ <Changelog1.8.1>更新日誌：
+
+- 新增功能：按住 Shift+Ctrl 鍵可將目前地圖上所有玩家控制的棋子指派到指定區域。
+
+- 新增特效：區域分配時閃爍，以及所有分配模式的黃色邊框。
+
+- 測試全新版本通知選單。
+
+- 忘記更新原始碼了，已更新。
+ </Changelog1.8.1>
+</LanguageData>

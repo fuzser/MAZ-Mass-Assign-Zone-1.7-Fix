@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Przytrzymaj Shift, aby przypisać wszystkie wymienione pionki do strefy!\nPrzytrzymaj Shift+Control, aby przypisać wszystkie pionki na bieżącej mapie do strefy!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Strefa Mass Assign została zaktualizowana do wersji</MAZUpdate>
+ <Changelog1.8.1>Dziennik zmian:
+- Dodano nową funkcję, dzięki której przytrzymanie klawiszy Shift+Control przypisze wszystkie pionki kontrolowane przez gracza na bieżącej mapie do strefy.
+- Dodano nowe efekty: miganie przy przypisywaniu strefy i żółtą ramkę dla wszystkich trybów przypisania.
+- Testuję to fajne menu powiadomień nowej wersji.
+- Zapomniałem zaktualizować kod źródłowy, też to zrobiłem.
+ </Changelog1.8.1>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Pidä shift-näppäintä painettuna määrittääksesi kaikki listatut sotilaat vyöhykkeeseen!\nPidä shift+ctrl-näppäintä painettuna määrittääksesi kaikki nykyisen kartan sotilaat vyöhykkeeseen!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Massamääräysalue on päivitetty versioon</MAZUpdate>
+ <Changelog1.8.1>Muutosloki:
+- Lisätty uusi ominaisuus, jossa shift+control-näppäinyhdistelmän pitäminen määrittää kaikki pelaajan ohjaamat sotilaat nykyisellä kartalla alueelle.
+- Lisätty uusia tehosteita; välähdys alueelle määritettäessä ja keltainen reunus kaikille määritystiloille.
+- Testataan tätä hienoa uuden version ilmoitusvalikkoa.
+- Unohdin päivittää lähdekoodin, tein sen myös.
+ </Changelog1.8.1>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Podržte kláves Shift, ak chcete priradiť všetky uvedené figúrky do zóny!\nPodržte kláves Shift+Ctrl, ak chcete priradiť všetky figúrky na aktuálnej mape do zóny!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Hromadné priradenie zóny bolo aktualizované na verziu</MAZUpdate>
+ <Changelog1.8.1>Záznam zmien:
+- Pridaná nová funkcia, kde podržaním klávesov shift+control sa všetky figúrky ovládané hráčom na aktuálnej mape priradia k zóne.
+- Pridané nové efekty; blesk pri priradení zóny a žltý okraj pre všetky režimy priradenia.
+- Testovanie tejto skvelej ponuky oznámení o novej verzii.
+- Zabudol som aktualizovať zdrojový kód, aj to som urobil.
+ </Changelog1.8.1>
+</LanguageData>

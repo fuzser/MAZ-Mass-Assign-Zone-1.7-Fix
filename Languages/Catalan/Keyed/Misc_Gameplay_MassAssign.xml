@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Mantingueu premuda la tecla Majúscules per assignar tots els peons de la llista a una zona!\nMantingueu premuda la tecla Majúscules+Control per assignar tots els peons del mapa actual a una zona!</AllowedAreaShiftClickTip>
+ <MAZUpdate>La zona d'assignació massiva s'ha actualitzat a la versió</MAZUpdate>
+ <Changelog1.8.1>Registre de canvis:
+- S'ha afegit una nova funció on mantenir premuda la tecla Majúscules+Control assignarà tots els peons controlats pels jugadors al mapa actual a la zona.
+- S'han afegit nous efectes; parpelleig en l'assignació de zona i una vora groga per a tot el mode d'assignació.
+- Provant aquest menú de notificacions de nova versió tan interessant.
+- He oblidat d'actualitzar el codi font, també ho he fet.
+ </Changelog1.8.1>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Shift キーを押したままにすると、リストされているすべてのポーンをゾーンに割り当てます。\nShift キーと Ctrl キーを押したままにすると、現在のマップ上のすべてのポーンをゾーンに割り当てます。</AllowedAreaShiftClickTip>
+ <MAZUpdate>ゾーン一括割り当てがバージョン にアップデートされました。</MAZUpdate>
+ <Changelog1.8.1>変更ログ:
+- Shift+Ctrl キーを押すと、現在のマップ上のプレイヤーが操作するすべてのポーンをゾーンに割り当てる新機能を追加しました。
+- 新しいエフェクトを追加しました。ゾーン割り当て時に点滅し、割り当てモード全体を示す黄色の枠線が表示されます。
+- このクールな新バージョン通知メニューをテストしています。
+- ソースの更新を忘れていましたが、それもやりました。
+ </Changelog1.8.1>
+</LanguageData>

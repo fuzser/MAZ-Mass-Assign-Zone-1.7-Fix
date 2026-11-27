@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Mantén pulsada la tecla Mayús para asignar todos los peones listados a una zona.\nMantén pulsadas las teclas Mayús + Control para asignar todos los peones del mapa actual a una zona.</AllowedAreaShiftClickTip>
+ <MAZUpdate>Se ha actualizado la función Asignación Masiva de Zonas a la versión</MAZUpdate>
+ <Changelog1.8.1>Registro de cambios:
+
+- Se ha añadido una nueva función: al mantener pulsadas las teclas Mayús+Ctrl, se asignarán todos los peones controlados por el jugador en el mapa actual a la zona.
+
+- Se han añadido nuevos efectos: un destello al asignar una zona y un borde amarillo para el modo de asignación general.
+
+- Probando el nuevo menú de notificaciones de la versión.
+
+- Se me olvidó actualizar el código fuente; ya lo he hecho.
+ </Changelog1.8.1>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Maintenez la touche Maj enfoncée pour assigner tous les pions listés à une zone!\nMaintenez Maj + Ctrl enfoncées pour assigner tous les pions de la carte actuelle à une zone!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Mass Assign Zone a été mis à jour vers la version</MAZUpdate>
+ <Changelog1.8.1>Journal des modifications :
+
+- Ajout d'une nouvelle fonctionnalité : maintenir Maj + Ctrl permet d'assigner tous les pions contrôlés par le joueur sur la carte actuelle à la zone.
+
+- Ajout de nouveaux effets : un flash lors de l'assignation à une zone et une bordure jaune pour le mode d'assignation général.
+
+- Test du nouveau menu de notifications de mise à jour.
+
+- Mise à jour du code source oubliée, c'est chose faite.
+ </Changelog1.8.1>
+</LanguageData>

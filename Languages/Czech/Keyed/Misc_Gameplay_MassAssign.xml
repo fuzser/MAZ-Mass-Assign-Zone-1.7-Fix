@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Podržte klávesu Shift pro přiřazení všech uvedených figurek do zóny!\nPodržte klávesu Shift+Ctrl pro přiřazení všech figurek na aktuální mapě do zóny!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Hromadné přiřazení zóny bylo aktualizováno na verzi</MAZUpdate>
+ <Changelog1.8.1>Záznam změn:
+- Přidána nová funkce, kdy podržením kláves Shift+Ctrl se všechny figurky ovládané hráčem na aktuální mapě přiřadí k zóně.
+- Přidány nové efekty; blesk při přiřazení zóny a žlutý okraj pro všechny režimy přiřazení.
+- Testování této skvělé nabídky oznámení o nové verzi.
+- Zapomněl jsem aktualizovat zdrojový kód, to jsem udělal taky.
+ </Changelog1.8.1>
+</LanguageData>

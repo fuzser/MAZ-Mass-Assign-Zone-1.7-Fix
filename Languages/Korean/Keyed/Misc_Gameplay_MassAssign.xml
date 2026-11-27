@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Shift 키를 누르고 있으면 나열된 모든 폰이 특정 영역에 할당됩니다!\nShift+Control 키를 누르고 있으면 현재 맵에 있는 모든 폰이 특정 영역에 할당됩니다!</AllowedAreaShiftClickTip>
+ <MAZUpdate>대량 영역 할당 기능이 업데이트되었습니다.</MAZUpdate>
+ <Changelog1.8.1>변경 사항:
+- Shift+Ctrl 키를 누르면 현재 맵에서 플레이어가 조종하는 모든 폰을 해당 영역에 할당하는 새로운 기능이 추가되었습니다.
+- 새로운 효과가 추가되었습니다. 영역 할당 시 점멸 효과와 모든 할당 모드에 노란색 테두리가 적용됩니다.
+- 멋진 새 버전 알림 메뉴를 테스트 중입니다.
+- 소스 업데이트를 깜빡하고 있었는데, 업데이트했습니다.
+ </Changelog1.8.1>
+</LanguageData>

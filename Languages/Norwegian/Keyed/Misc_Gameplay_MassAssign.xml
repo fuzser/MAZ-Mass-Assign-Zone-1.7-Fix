@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Hold Shift nede for å tilordne alle oppførte bønder til en sone!\nHold Shift+Ctrl nede for å tilordne alle bønder på gjeldende kart til en sone!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Massetildelingssone har blitt oppdatert til versjon</MAZUpdate>
+ <Changelog1.8.1>Endringslogg:
+- Lagt til ny funksjon der det å holde shift+control nede vil tilordne alle spillerstyrte brikker på gjeldende kart til sonen.
+- Lagt til nye effekter; blink ved sonetildeling og en gul kant for all tildelingsmodus.
+- Tester denne kule varslingsmenyen for den nye versjonen.
+- Glemte å oppdatere kildekoden, gjorde det også.
+ </Changelog1.8.1>
+</LanguageData>

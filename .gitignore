@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+PublishedFileId.txt
+**/PublishedFileId.txt
+/Source/Extracted/
+/Source/MassAssignZone.zip
+/1.5/
+/Old/

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Mantenha pressionada a tecla Shift para atribuir todos os peões listados a uma zona!\nMantenha pressionadas as teclas Shift + Control para atribuir todos os peões no mapa atual a uma zona!</AllowedAreaShiftClickTip>
+ <MAZUpdate>A função Atribuição em Massa de Zonas foi atualizada para a versão [versão].</MAZUpdate>
+ <Changelog1.8.1>Registro de alterações:
+- Adicionada nova funcionalidade: pressionar Shift + Control atribuirá todos os peões controlados pelo jogador no mapa atual à zona.
+
+- Adicionados novos efeitos: um efeito de flash na atribuição de zona e uma borda amarela para todos os modos de atribuição.
+
+- Testando este novo menu de notificações de versão.
+
+- Esqueci de atualizar o código-fonte, já atualizei também.
+ </Changelog1.8.1>
+</LanguageData>

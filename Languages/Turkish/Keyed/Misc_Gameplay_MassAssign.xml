@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Listelenen tüm piyonları bir bölgeye atamak için Shift tuşuna basılı tutun!\nMevcut haritadaki tüm piyonları bir bölgeye atamak için Shift+Control tuşlarına basılı tutun!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Toplu Atama Bölgesi şu sürüme güncellendi</MAZUpdate>
+ <Changelog1.8.1>Değişiklik Günlüğü:
+- Shift+Control tuşlarına basıldığında mevcut haritadaki tüm oyuncu kontrolündeki piyonların bölgeye atanmasını sağlayan yeni bir özellik eklendi.
+- Yeni efektler eklendi; bölge atamalarında flaş ve tüm atama modları için sarı bir çerçeve.
+- Bu harika yeni sürüm bildirim menüsünü test ediyorum.
+- Kaynağı güncellemeyi unuttum, ben de yaptım.
+ </Changelog1.8.1>
+</LanguageData>

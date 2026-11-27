@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Hold Shift and left-click to assign all listed pawns to an area.</AllowedAreaShiftClickTip>
+ <MAZ_SettingsCategory>MAZ Mass Assign Zone</MAZ_SettingsCategory>
+ <MAZ_AllPawnsShortcutSetting>All player-controlled pawns shortcut</MAZ_AllPawnsShortcutSetting>
+ <MAZ_ModifierHelp>Select one to three unique modifier keys. Left-click is fixed.</MAZ_ModifierHelp>
+ <MAZ_AtLeastOneModifier>Select at least one modifier key.</MAZ_AtLeastOneModifier>
+ <MAZ_CurrentShortcut>Current shortcut: {0}</MAZ_CurrentShortcut>
+ <MAZ_LeftMouseButton>Left-click</MAZ_LeftMouseButton>
+ <MAZ_ListedPawnsTip>Hold Shift and left-click an area to update all currently listed pawns.</MAZ_ListedPawnsTip>
+ <MAZ_AllPawnsTip>Hold {0} on an area to update every player-controlled pawn on the current map.</MAZ_AllPawnsTip>
+ <MAZUpdate>Mass Assign Zone has been updated to version</MAZUpdate>
+ <Changelog1.8.1>Change log:
+- Added new feature where holding shift+control will assign all player controlled pawns on the current map to the zone.
+- Added new effects; flash on zone assignment and a yellow border for all assignment mode.
+- Testing this cool new version notification menu.
+- Forgot to update source, did that too.
+ </Changelog1.8.1>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+ <AllowedAreaShiftClickTip>Houd Shift ingedrukt om alle pionnen in de lijst aan een zone toe te wijzen!\nHoud Shift+Control ingedrukt om alle pionnen op de huidige kaart aan een zone toe te wijzen!</AllowedAreaShiftClickTip>
+ <MAZUpdate>Mass Assign Zone is bijgewerkt naar versie</MAZUpdate>
+ <Changelog1.8.1>Wijzigingslogboek:
+- Nieuwe functie toegevoegd waarbij het ingedrukt houden van Shift+Control alle pionnen die door de speler worden bestuurd op de huidige kaart aan de zone toewijst.
+- Nieuwe effecten toegevoegd: flits bij zonetoewijzing en een gele rand voor alle toewijzingsmodi.
+- Dit coole meldingsmenu voor de nieuwe versie wordt getest.
+- Vergat de broncode bij te werken, heb dat ook gedaan.
+ </Changelog1.8.1>
+</LanguageData>
