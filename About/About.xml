@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>MAZ Mass Assign Zone - 1.7 Fix (Continued) — Original by wazz/carp</name>
   <author>WorldLeader</author>
-  <packageId>worldleader.mazmassassignzone</packageId>
+  <packageId>wazz.UI.MAZ</packageId>
   <url>https://github.com/fuzser/MAZ-Mass-Assign-Zone-1.7-Fix</url>
   <modVersion>1.9.1</modVersion>
   <incompatibleWith>
