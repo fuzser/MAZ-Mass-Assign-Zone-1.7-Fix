@@ -5,9 +5,6 @@
   <packageId>wazz.UI.MAZ</packageId>
   <url>https://github.com/fuzser/MAZ-Mass-Assign-Zone-1.7-Fix</url>
   <modVersion>1.9.1</modVersion>
-  <incompatibleWith>
-    <li>wazz.UI.MAZ</li>
-  </incompatibleWith>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
